@@ -60,7 +60,7 @@ This serverless architecture enables highly scalable, event-driven processing wi
 
 ### Prerequisites
 
-- [PowerShell 7.4](https://docs.microsoft.com/powershell/scripting/install/installing-powershell) or later
+- [PowerShell 7.4](https://learn.microsoft.com/powershell/scripting/install/installing-powershell) or later
 - [Azure Functions Core Tools](https://docs.microsoft.com/azure/azure-functions/functions-run-local#install-the-azure-functions-core-tools)
 - [Azure Developer CLI (azd)](https://docs.microsoft.com/azure/developer/azure-developer-cli/install-azd)
 - [Azurite](https://github.com/Azure/Azurite)
@@ -81,8 +81,8 @@ This serverless architecture enables highly scalable, event-driven processing wi
    chmod +x ./infra/scripts/*.sh 
    ```
    Windows:
-   ```Powershell
-   set-executionpolicy remotesigned
+   ```powershell
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
    ```
 
 1. Provision Azure resources using azd
